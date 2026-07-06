@@ -1,0 +1,100 @@
+{
+ "homes": [
+  {
+    "id": "home-1",
+    "name": "Rumah Andi",
+    "address": "Jl. Melati No. 10, Sukamaju, Bandung",
+    "lat": -6.9175,
+    "lng": 107.6191,
+    "type": "home"
+  },
+  {
+    "id": "home-2",
+    "name": "Rumah Budi",
+    "address": "Jl. Mawar No. 22, Sukamaju, Bandung",
+    "lat": -6.9230,
+    "lng": 107.6115,
+    "type": "home"
+  },
+  {
+    "id": "home-3",
+    "name": "Rumah Citra",
+    "address": "Jl. Anggrek No. 8, Sukamaju, Bandung",
+    "lat": -6.9110,
+    "lng": 107.6280,
+    "type": "home"
+  }
+],
+"destinations": [
+  {
+    "id": "clinic",
+    "name": "Klinik Sehat Sentosa",
+    "shortName": "Klinik Sehat",
+    "address": "Jl. Sejahtera No. 5, Bandung",
+    "category": "Fasilitas Kesehatan",
+    "categoryKey": "health",
+    "lat": -6.9095,
+    "lng": 107.6191,
+    "icon": "hospital",
+    "color": "#3B82F6",
+    "glowColor": "rgba(59,130,246,0.4)",
+    "tailwindColor": "blue"
+  },
+  {
+    "id": "bank",
+    "name": "bank Mandiri Cabang Sukamaju",
+    "shortName": "bank Mandiri",
+    "address": "Jl. Raya Sukamaju No. 12, Bandung",
+    "category": "Perbankan",
+    "categoryKey": "banking",
+    "lat": -6.9175,
+    "lng": 107.6056,
+    "icon": "landmark",
+    "color": "#22C55E",
+    "glowColor": "rgba(34,197,94,0.4)",
+    "tailwindColor": "green"
+  },
+  {
+    "id": "market",
+    "name": "Superindo Sukamaju",
+    "shortName": "Superindo",
+    "address": "Jl. Pasar Baru No. 3, Bandung",
+    "category": "Market",
+    "categoryKey": "market",
+    "lat": -6.9175,
+    "lng": 107.6326,
+    "icon": "shopping-cart",
+    "color": "#F97316",
+    "glowColor": "rgba(249,115,22,0.4)",
+    "tailwindColor": "orange"
+  },
+  {
+    "id": "school",
+    "name": "SD Negeri 05 Sukamaju",
+    "shortName": "SDN 05 Sukamaju",
+    "address": "Jl. Pendidikan No. 7, Bandung",
+    "category": "Pendidikan",
+    "categoryKey": "education",
+    "lat": -6.9275,
+    "lng": 107.6056,
+    "icon": "graduation-cap",
+    "color": "#8B5CF6",
+    "glowColor": "rgba(139,92,246,0.4)",
+    "tailwindColor": "violet"
+  },
+  {
+    "id": "mosque",
+    "name": "Masjid Al-Ikhlas",
+    "shortName": "Masjid Al-Ikhlas",
+    "address": "Jl. Masjid Raya No. 1, Bandung",
+    "category": "Peribadatan",
+    "categoryKey": "worship",
+    "lat": -6.9275,
+    "lng": 107.6326,
+    "icon": "mosque",
+    "color": "#EF4444",
+    "glowColor": "rgba(239,68,68,0.4)",
+    "tailwindColor": "red"
+  }
+]
+}

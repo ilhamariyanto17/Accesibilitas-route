@@ -1,0 +1,112 @@
+{
+  "clinic": {
+    "score": 78,
+    "grade": "Baik",
+    "recommendation": "Rute Ramah Kursi Roda",
+    "recType": "good",
+    "tips": [
+      "Terdapat 2 titik penyeberangan zebra cross",
+      "Gunakan tombol suara di persimpangan Jl. Sejahtera",
+      "Trotoar lebar cukup untuk kursi roda elektrik"
+    ],
+    "indicators": {
+      "sidewalk":   { "label": "Lebar Jalur Pedestrian", "value": 82, "unit": "1,6 m",        "status": "Baik",   "detail": "Memadai untuk kursi roda" },
+      "surface":    { "label": "Kualitas Permukaan",     "value": 70, "unit": "Sedikit Tidak Rata","status": "Cukup", "detail": "Beberapa bagian perlu perbaikan" },
+      "greenery":   { "label": "Peneduh (Greenery)",     "value": 60, "unit": "60%",           "status": "Baik",   "detail": "Pohon peneduh tersedia" },
+      "lighting":   { "label": "Pencahayaan",            "value": 65, "unit": "Cukup Terang",  "status": "Cukup",  "detail": "Lampu jalan aktif malam hari" },
+      "air":        { "label": "Kualitas Udara",         "value": 80, "unit": "PM2.5: 12μg",   "status": "Baik",   "detail": "Udara bersih dan segar" },
+      "noise":      { "label": "Kebisingan",             "value": 55, "unit": "65 dB",         "status": "Sedang", "detail": "Lalu lintas sedang" },
+      "traffic":    { "label": "Kepadatan Lalu Lintas",  "value": 75, "unit": "Lancar",        "status": "Rendah", "detail": "Volume kendaraan rendah" },
+      "safety":     { "label": "Keamanan",               "value": 85, "unit": "Aman",          "status": "Baik",   "detail": "Kawasan patroli aktif" },
+      "facilities": { "label": "Fasilitas Aksesibilitas","value": 62, "unit": "Sebagian Ada",  "status": "Cukup",  "detail": "Ramp & Guiding Block" }
+    }
+  },
+  "bank": {
+    "score": 65,
+    "grade": "Cukup",
+    "recommendation": "Perhatikan Kebisingan Tinggi",
+    "recType": "warning",
+    "tips": [
+      "Tersedia parkir khusus disabilitas di samping gedung",
+      "ATM memiliki aksesibilitas kursi roda",
+      "Hindari waktu rush hour pukul 07.00-09.00"
+    ],
+    "indicators": {
+      "sidewalk":   { "label": "Lebar Jalur Pedestrian", "value": 60, "unit": "1,3 m",        "status": "Cukup",  "detail": "Cukup untuk kursi roda standar" },
+      "surface":    { "label": "Kualitas Permukaan",     "value": 75, "unit": "Rata",          "status": "Baik",   "detail": "Permukaan diaspal dengan baik" },
+      "greenery":   { "label": "Peneduh (Greenery)",     "value": 40, "unit": "40%",           "status": "Cukup",  "detail": "Minim pohon peneduh" },
+      "lighting":   { "label": "Pencahayaan",            "value": 55, "unit": "Kurang Terang", "status": "Kurang", "detail": "Beberapa lampu mati" },
+      "air":        { "label": "Kualitas Udara",         "value": 65, "unit": "PM2.5: 18μg",   "status": "Cukup",  "detail": "Polusi sedang dari kendaraan" },
+      "noise":      { "label": "Kebisingan",             "value": 45, "unit": "72 dB",         "status": "Tinggi", "detail": "Dekat persimpangan ramai" },
+      "traffic":    { "label": "Kepadatan Lalu Lintas",  "value": 55, "unit": "Sedang",        "status": "Sedang", "detail": "Padat di jam tertentu" },
+      "safety":     { "label": "Keamanan",               "value": 70, "unit": "Cukup Aman",   "status": "Cukup",  "detail": "Area komersial aktif" },
+      "facilities": { "label": "Fasilitas Aksesibilitas","value": 50, "unit": "Ramp Ada",      "status": "Cukup",  "detail": "Ramp tersedia, guiding block tidak" }
+    }
+  },
+  "market": {
+    "score": 72,
+    "grade": "Baik",
+    "recommendation": "Akses Masuk Mudah",
+    "recType": "good",
+    "tips": [
+      "Terdapat lift khusus disabilitas di pintu utama",
+      "Troli kursi roda gratis tersedia di pintu masuk",
+      "Area parkir disabilitas dekat pintu masuk"
+    ],
+    "indicators": {
+      "sidewalk":   { "label": "Lebar Jalur Pedestrian", "value": 75, "unit": "1,5 m",        "status": "Baik",   "detail": "Lebar standar internasional" },
+      "surface":    { "label": "Kualitas Permukaan",     "value": 80, "unit": "Rata",          "status": "Baik",   "detail": "Permukaan rata dan tidak licin" },
+      "greenery":   { "label": "Peneduh (Greenery)",     "value": 35, "unit": "35%",           "status": "Cukup",  "detail": "Area komersial minim pohon" },
+      "lighting":   { "label": "Pencahayaan",            "value": 78, "unit": "Terang",        "status": "Baik",   "detail": "Lampu LED terang sepanjang jalan" },
+      "air":        { "label": "Kualitas Udara",         "value": 60, "unit": "PM2.5: 20μg",   "status": "Cukup",  "detail": "Dekat area parkir kendaraan" },
+      "noise":      { "label": "Kebisingan",             "value": 50, "unit": "68 dB",         "status": "Sedang", "detail": "Keramaian pasar normal" },
+      "traffic":    { "label": "Kepadatan Lalu Lintas",  "value": 60, "unit": "Sedang",        "status": "Sedang", "detail": "Volume sedang saat weekend" },
+      "safety":     { "label": "Keamanan",               "value": 80, "unit": "Aman",          "status": "Baik",   "detail": "Satpam aktif 24 jam" },
+      "facilities": { "label": "Fasilitas Aksesibilitas","value": 70, "unit": "Lift & Ramp",   "status": "Baik",   "detail": "Fasilitas lengkap tersedia" }
+    }
+  },
+  "school": {
+    "score": 58,
+    "grade": "Cukup",
+    "recommendation": "Area Pencahayaan Kurang",
+    "recType": "danger",
+    "tips": [
+      "Area sekolah sangat ramai jam 07.00-08.00",
+      "Gunakan jalur belakang untuk akses lebih mudah",
+      "Minta bantuan penjaga sekolah saat diperlukan"
+    ],
+    "indicators": {
+      "sidewalk":   { "label": "Lebar Jalur Pedestrian", "value": 55, "unit": "1,1 m",        "status": "Kurang", "detail": "Tidak memadai untuk kursi roda lebar" },
+      "surface":    { "label": "Kualitas Permukaan",     "value": 60, "unit": "Tidak Rata",    "status": "Cukup",  "detail": "Permukaan bergelombang di beberapa titik" },
+      "greenery":   { "label": "Peneduh (Greenery)",     "value": 70, "unit": "70%",           "status": "Baik",   "detail": "Pohon rindang sepanjang jalur" },
+      "lighting":   { "label": "Pencahayaan",            "value": 45, "unit": "Redup",         "status": "Kurang", "detail": "Butuh penambahan lampu jalan" },
+      "air":        { "label": "Kualitas Udara",         "value": 72, "unit": "PM2.5: 14μg",   "status": "Baik",   "detail": "Banyak vegetasi menyerap polusi" },
+      "noise":      { "label": "Kebisingan",             "value": 60, "unit": "70 dB",         "status": "Sedang", "detail": "Keramaian anak sekolah" },
+      "traffic":    { "label": "Kepadatan Lalu Lintas",  "value": 40, "unit": "Padat",         "status": "Tinggi", "detail": "Antar jemput sekolah padat" },
+      "safety":     { "label": "Keamanan",               "value": 65, "unit": "Cukup",         "status": "Cukup",  "detail": "Perlu pengawasan ekstra" },
+      "facilities": { "label": "Fasilitas Aksesibilitas","value": 40, "unit": "Terbatas",      "status": "Kurang", "detail": "Ramp belum tersedia semua" }
+    }
+  },
+  "mosque": {
+    "score": 70,
+    "grade": "Baik",
+    "recommendation": "Rute Cukup Nyaman",
+    "recType": "good",
+    "tips": [
+      "Tersedia area wudhu khusus disabilitas",
+      "Parkir sangat dekat dengan pintu masuk utama",
+      "Jam ramai: Jumat siang dan waktu sholat"
+    ],
+    "indicators": {
+      "sidewalk":   { "label": "Lebar Jalur Pedestrian", "value": 70, "unit": "1,4 m",        "status": "Baik",   "detail": "Cukup lebar dan terawat" },
+      "surface":    { "label": "Kualitas Permukaan",     "value": 65, "unit": "Sedikit Tdk Rata","status": "Cukup","detail": "Perbaikan minor diperlukan" },
+      "greenery":   { "label": "Peneduh (Greenery)",     "value": 55, "unit": "55%",           "status": "Baik",   "detail": "Taman masjid yang asri" },
+      "lighting":   { "label": "Pencahayaan",            "value": 72, "unit": "Cukup Terang",  "status": "Baik",   "detail": "Lampu masjid menerangi sekitar" },
+      "air":        { "label": "Kualitas Udara",         "value": 75, "unit": "PM2.5: 11μg",   "status": "Baik",   "detail": "Area terbuka dan bersih" },
+      "noise":      { "label": "Kebisingan",             "value": 65, "unit": "63 dB",         "status": "Sedang", "detail": "Azan merupakan sumber utama" },
+      "traffic":    { "label": "Kepadatan Lalu Lintas",  "value": 70, "unit": "Lancar",        "status": "Rendah", "detail": "Jalan sekitar relatif sepi" },
+      "safety":     { "label": "Keamanan",               "value": 78, "unit": "Aman",          "status": "Baik",   "detail": "Komunitas masyarakat aktif" },
+      "facilities": { "label": "Fasilitas Aksesibilitas","value": 65, "unit": "Ramp Ada",      "status": "Cukup",  "detail": "Ramp tersedia, handrail ada" }
+    }
+  }
+}

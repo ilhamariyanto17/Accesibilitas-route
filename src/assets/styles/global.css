@@ -1,0 +1,283 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Fonts ─────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ─── Theme ─────────────────────────────────────────────────────────────── */
+
+:root {
+  --bg-primary: #f8fbff;
+  --bg-secondary: #eef4ff;
+
+  --card-bg:
+    rgba(255,255,255,0.76);
+
+  --card-border:
+    rgba(226,232,240,0.75);
+
+  --text-primary: #0f172a;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  --accent: #0ea5e9;
+  --accent-soft: #e0f2fe;
+
+  --shadow-soft:
+    0 8px 24px rgba(15,23,42,0.05);
+
+  --shadow-floating:
+    0 12px 40px rgba(15,23,42,0.07);
+}
+
+/* ─── Reset ─────────────────────────────────────────────────────────────── */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  font-family:
+    'DM Sans',
+    system-ui,
+    sans-serif;
+
+  background:
+    linear-gradient(
+      180deg,
+      var(--bg-primary) 0%,
+      var(--bg-secondary) 100%
+    );
+
+  color: var(--text-primary);
+
+  -webkit-font-smoothing:
+    antialiased;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background:
+    rgba(148,163,184,0.35);
+
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background:
+    rgba(100,116,139,0.5);
+}
+
+/* ─── Leaflet ───────────────────────────────────────────────────────────── */
+
+.leaflet-container {
+  background: #edf4ff !important;
+
+  font-family:
+    'DM Sans',
+    system-ui,
+    sans-serif;
+}
+
+/* Attribution */
+
+.leaflet-control-attribution {
+  background:
+    rgba(255,255,255,0.82) !important;
+
+  color:
+    rgba(15,23,42,0.55) !important;
+
+  font-size: 10px !important;
+
+  border-radius:
+    10px 0 0 0 !important;
+
+  backdrop-filter: blur(10px);
+
+  border:
+    1px solid rgba(255,255,255,0.7);
+
+  box-shadow:
+    0 4px 20px rgba(15,23,42,0.06);
+}
+
+.leaflet-control-attribution a {
+  color:
+    rgba(15,23,42,0.75) !important;
+}
+
+/* Popup */
+
+.leaflet-popup-content-wrapper {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-tip-container {
+  display: none;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+}
+
+.custom-pulse-icon,
+.home-icon {
+  background: none !important;
+  border: none !important;
+}
+
+/* ─── Typography ────────────────────────────────────────────────────────── */
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* ─── Glass System ──────────────────────────────────────────────────────── */
+
+.glass {
+  background: rgba(255,255,255,0.72);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border:
+    1px solid rgba(255,255,255,0.7);
+
+  box-shadow:
+    var(--shadow-soft);
+}
+
+.card-light {
+  background: var(--card-bg);
+
+  border:
+    1px solid var(--card-border);
+
+  backdrop-filter: blur(16px);
+
+  border-radius: 24px;
+
+  box-shadow:
+    var(--shadow-soft);
+}
+
+.overlay-panel {
+  background:
+    rgba(255,255,255,0.72);
+
+  backdrop-filter: blur(16px);
+
+  border:
+    1px solid rgba(226,232,240,0.7);
+
+  box-shadow:
+    var(--shadow-soft);
+}
+
+/* ─── Interactive ───────────────────────────────────────────────────────── */
+
+.interactive-item {
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.interactive-item:hover {
+  background:
+    rgba(255,255,255,0.92);
+
+  border-color:
+    rgba(203,213,225,0.9);
+}
+
+.card-active {
+  background:
+    var(--accent-soft);
+
+  border-color:
+    rgba(14,165,233,0.2);
+
+  color: #0369a1;
+}
+
+/* ─── Helpers ───────────────────────────────────────────────────────────── */
+
+.soft-border {
+  border:
+    1px solid rgba(226,232,240,0.7);
+}
+
+.floating-shadow {
+  box-shadow:
+    var(--shadow-floating);
+}
+
+/* ─── Optional Texture ──────────────────────────────────────────────────── */
+
+.scanlines::after {
+  content: '';
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 3px,
+      rgba(15,23,42,0.012) 3px,
+      rgba(15,23,42,0.012) 6px
+    );
+
+  pointer-events: none;
+}
+
+/* ─── Recharts ──────────────────────────────────────────────────────────── */
+
+.recharts-tooltip-wrapper {
+  z-index: 1000;
+}

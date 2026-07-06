@@ -1,0 +1,34 @@
+[
+  {
+    "id": "health-1",
+    "name": "RS Santosa",
+    "category": "Kesehatan",
+    "lat": -6.9147,
+    "lng": 107.6098,
+    "color": "#3b82f6"
+  },
+  {
+    "id": "school-1",
+    "name": "SDN Bandung",
+    "category": "Pendidikan",
+    "lat": -6.9211,
+    "lng": 107.6172,
+    "color": "#8b5cf6"
+  },
+  {
+    "id": "market-1",
+    "name": "Pasar Baru",
+    "category": "Perdagangan",
+    "lat": -6.9172,
+    "lng": 107.6101,
+    "color": "#f97316"
+  },
+  {
+    "id": "mosque-1",
+    "name": "Masjid Raya",
+    "category": "Ibadah",
+    "lat": -6.9219,
+    "lng": 107.6075,
+    "color": "#ef4444"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "key": "kesehatan",    "label": "Fasilitas Kesehatan", "color": "#3B82F6", "bgColor": "rgba(59,130,246,0.12)",  "borderColor": "rgba(59,130,246,0.3)",  "icon": "heart-pulse" },
+    { "key": "bank",   "label": "Perbankan",           "color": "#22C55E", "bgColor": "rgba(34,197,94,0.12)",   "borderColor": "rgba(34,197,94,0.3)",   "icon": "landmark" },
+    { "key": "market",    "label": "Market",              "color": "#F97316", "bgColor": "rgba(249,115,22,0.12)",  "borderColor": "rgba(249,115,22,0.3)",  "icon": "shopping-cart" },
+    { "key": "pendidikan", "label": "Pendidikan",          "color": "#8B5CF6", "bgColor": "rgba(139,92,246,0.12)",  "borderColor": "rgba(139,92,246,0.3)",  "icon": "graduation-cap" },
+    { "key": "peribadatan ",   "label": "Peribadatan",         "color": "#EF4444", "bgColor": "rgba(239,68,68,0.12)",   "borderColor": "rgba(239,68,68,0.3)",   "icon": "church" }
+  ]
+}

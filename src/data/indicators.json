@@ -1,0 +1,26 @@
+{
+  "criteria": [
+    { "key": "sidewalk",   "label": "Lebar Jalur Pedestrian", "ideal": "Ideal ≥ 1,5 m",          "icon": "footprints",     "color": "#EC4899" },
+    { "key": "surface",    "label": "Kualitas Permukaan",     "ideal": "Rata, tidak licin",        "icon": "layers",         "color": "#F97316" },
+    { "key": "greenery",   "label": "Peneduh (Greenery)",     "ideal": "Persentase area teduh",    "icon": "trees",          "color": "#22C55E" },
+    { "key": "lighting",   "label": "Pencahayaan",            "ideal": "Cukup terang di malam hari","icon": "lamp-floor",    "color": "#3B82F6" },
+    { "key": "air",        "label": "Kualitas Udara",         "ideal": "Kadar polutan rendah",     "icon": "wind",           "color": "#10B981" },
+    { "key": "noise",      "label": "Kebisingan",             "ideal": "Tingkat kebisingan ≤ 60 dB","icon": "volume-2",      "color": "#8B5CF6" },
+    { "key": "traffic",    "label": "Kepadatan Lalu Lintas",  "ideal": "Volume kendaraan rendah",  "icon": "car",            "color": "#06B6D4" },
+    { "key": "safety",     "label": "Keamanan",               "ideal": "Tingkat keamanan area",    "icon": "shield",         "color": "#F43F5E" },
+    { "key": "facilities", "label": "Fasilitas Aksesibilitas","ideal": "Ramp, guiding block, handrail","icon": "accessibility","color": "#6366F1" }
+  ],
+  "statusColors": {
+    "Baik":   "#22C55E",
+    "Cukup":  "#F59E0B",
+    "Kurang": "#EF4444",
+    "Sedang": "#F59E0B",
+    "Tinggi": "#EF4444",
+    "Rendah": "#22C55E"
+  },
+  "gradeColors": {
+    "Baik":   { "bg": "rgba(34,197,94,0.15)",  "text": "#4ADE80", "border": "rgba(34,197,94,0.3)" },
+    "Cukup":  { "bg": "rgba(245,158,11,0.15)", "text": "#FCD34D", "border": "rgba(245,158,11,0.3)" },
+    "Kurang": { "bg": "rgba(239,68,68,0.15)",  "text": "#F87171", "border": "rgba(239,68,68,0.3)" }
+  }
+}

@@ -1,0 +1,187 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+
+  background: #f4f7fb;
+
+  color: #0f172a;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar */
+* {
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========================= */
+/* LEAFLET */
+/* ========================= */
+
+.leaflet-container {
+  background: #eef4ff !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255,255,255,0.9) !important;
+
+  color: rgba(15,23,42,0.55) !important;
+
+  font-size: 9px !important;
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 10px;
+}
+
+.leaflet-control-attribution a {
+  color: rgba(15,23,42,0.7) !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip-container {
+  display: none;
+}
+
+.custom-pulse-icon,
+.home-icon {
+  background: none !important;
+  border: none !important;
+}
+
+/* ========================= */
+/* TYPOGRAPHY */
+/* ========================= */
+
+.font-display {
+  font-family: 'Syne', sans-serif;
+}
+
+.font-body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ========================= */
+/* GLASS */
+/* ========================= */
+
+.glass {
+  background: rgba(255,255,255,0.72);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.8);
+
+  box-shadow:
+    0 8px 30px rgba(15,23,42,0.06);
+}
+
+/* ========================= */
+/* SMART TOOLTIP */
+/* ========================= */
+
+.smart-tooltip,
+.smart-tooltip-active {
+  background: transparent !important;
+
+  border: none !important;
+
+  box-shadow: none !important;
+}
+
+.smart-tooltip::before,
+.smart-tooltip-active::before {
+  display: none !important;
+}
+
+.smart-tooltip .leaflet-tooltip-content,
+.smart-tooltip-active .leaflet-tooltip-content {
+  margin: 0 !important;
+
+  padding: 0 !important;
+}
+
+/* ========================= */
+/* TOOLTIP CONTENT */
+/* ========================= */
+
+.smart-tooltip-content {
+  min-width: 130px;
+
+  background: rgba(255,255,255,0.96);
+
+  border-radius: 16px;
+
+  padding: 10px 12px;
+
+  border: 1px solid rgba(226,232,240,0.9);
+
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 10px 30px rgba(15,23,42,0.08);
+
+  transition: all 0.25s ease;
+}
+
+/* ACTIVE */
+.smart-tooltip-active .smart-tooltip-content {
+  transform: scale(1.03);
+
+  box-shadow:
+    0 16px 40px rgba(15,23,42,0.12);
+
+  border-width: 1px;
+}
+
+/* TITLE */
+.smart-tooltip-title {
+  margin: 0;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #0f172a;
+
+  line-height: 1.25;
+}
+
+/* META */
+.smart-tooltip-meta {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  margin-top: 5px;
+
+  font-size: 11px;
+
+  color: #64748b;
+
+  font-weight: 600;
+}
